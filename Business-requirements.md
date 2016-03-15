@@ -1,0 +1,11 @@
+Business requirements:
+* Create user profile;
+* Modify my user information;
+* Delete my user profile(includes deleting statements created by this user);
+* Create statement by only one user;
+* Delete my statement(this includes deleting votes and comments related to this statement);
+* Vote for/against statement(include changing vote);
+* Comment statement;
+* Get top "fors" statements;
+* Get the most active users who create statements;
+* Get the most active users who vote statements.
