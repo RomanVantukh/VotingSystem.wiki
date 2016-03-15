@@ -5,7 +5,7 @@ Business requirements:
 * Create statement by only one user;
 * Delete my statement(this includes deleting votes and comments related to this statement);
 * Vote for/against statement(include changing vote);
-* Comment statement;
+* Comment statement(can be more than one comment to some statement from some user);
 * Get top "fors" statements;
 * Get the most active users who create statements;
 * Get the most active users who vote statements.
